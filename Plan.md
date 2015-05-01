@@ -16,9 +16,13 @@
  * Mongodb wire protocol
 * Framework
  * Rails source code
+
 ### In Progress
+
 - [ ] AWS Product FAQs - 5
+
 ### Not Started
+
 - [ ] AWS Whitepapers
 - [ ] AWS Associate Architect Certificate
 - [ ] AWS Professional Architect Certificate
@@ -28,4 +32,5 @@
 - [ ] Read Apollo code
 - [ ] Read Brazil code
 - [ ] Read Pipelines code
+
 ### Finished
